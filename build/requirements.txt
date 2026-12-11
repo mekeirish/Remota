@@ -1,0 +1,11 @@
+flask
+flask-socketio
+simple-websocket
+pynput
+mss
+pillow
+uiautomation
+qrcode[pil]
+pystray
+zeroconf
+comtypes

@@ -1,0 +1,21 @@
+name: Bexe
+on:
+  push:
+    paths: ['build/**']
+permissions:
+  contents: write
+jobs:
+  exe:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Compilation
+        run: python build/build.py
+      - name: Publication
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: gh release create "build-${{ github.run_number }}" out/* --title "Build ${{ github.run_number }}" --notes "Bexe" --target "${{ github.sha }}"

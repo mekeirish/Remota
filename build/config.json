@@ -1,0 +1,11 @@
+{
+  "name": "Remota",
+  "onefile": true,
+  "windowed": true,
+  "icon": true,
+  "files": [],
+  "hidden": "engineio.async_drivers.threading,simple_websocket,PIL.Image,PIL.ImageDraw,PIL.ImageTk,pystray._win32,comtypes",
+  "extra": "--collect-all uiautomation --collect-all zeroconf --collect-all qrcode",
+  "bexePage": true,
+  "stamp": 1796977868495
+}
